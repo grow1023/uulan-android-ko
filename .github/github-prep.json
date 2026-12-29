@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "repoType": "docs",
+  "mode": "baseline",
+  "baselineCommit": null,
+  "reviewedHead": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
+  "references": [
+    {
+      "repo": "jizizr/uulan",
+      "commit": "f41f46617dfabf926418e0ddf2f4d95e7f095d9c",
+      "inspected": [
+        "README.md",
+        "LICENSE",
+        "docs/guide.md",
+        "mobile/android/version.properties",
+        "mobile/android/app/build.gradle.kts",
+        "tools/build-android.sh",
+        "tools/build-android-ffi.sh",
+        ".github/workflows/android.yml"
+      ],
+      "adopted": [
+        "Pinned the Android source and separated the client from host packages to preserve the upstream build workflow.",
+        "Kept the upstream license and direct connection steps so users can verify their installation."
+      ],
+      "rejected": [
+        "The guide avoids port forwarding and browser access because the intended connection uses a private network."
+      ]
+    }
+  ],
+  "reproducibility": {
+    "prerequisites": [
+      "Bash",
+      "Git",
+      "Python 3.10 or newer"
+    ],
+    "install": {
+      "status": "not-applicable",
+      "command": "",
+      "evidence": "",
+      "reason": "The repository contains documentation, an Android patch and offline checks. Install the separate APK from Releases on Android."
+    },
+    "test": {
+      "status": "verified",
+      "command": "bash gates/verify_uulan-android-ko.sh .",
+      "evidence": "Exit 0. Verified four guides, six requirements, twelve file count checks, source patch and download metadata. All four negative tests passed.",
+      "reason": ""
+    }
+  },
+  "ci": {
+    "workflows": [],
+    "remote": "not-configured",
+    "runUrl": "",
+    "runSha": ""
+  },
+  "license": {
+    "status": "present",
+    "file": "LICENSE",
+    "attribution": [
+      "Copyright (c) 2026 jizizr, MIT. See LICENSE and SOURCE.md."
+    ]
+  },
+  "privacy": {
+    "gaps": []
+  },
+  "diffReview": null,
+  "readiness": {
+    "verified": [
+      "Release digest and QR destination",
+      "Signature and 16 KB package alignment",
+      "Patch applied to the pinned source and compared across 38 files",
+      "47 Android unit tests",
+      "Distribution checks and negative tests"
+    ],
+    "unverified": [
+      "Physical device and external network connection",
+      "Sustained keyboard input on Android hardware",
+      "Independent binary reproduction"
+    ],
+    "blocked": []
+  }
+}

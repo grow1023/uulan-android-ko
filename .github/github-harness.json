@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "profile": "public-full",
+  "intent": {
+    "visibility": "public",
+    "images": "required",
+    "languages": [
+      "en",
+      "ko",
+      "ja",
+      "zh"
+    ],
+    "release": "requested",
+    "description": "비공식 uulan 안드로이드 한국어판 · APK 다운로드, 맥 연결 안내, AI 설정 가이드, Android source patch",
+    "homepage": "",
+    "topics": [
+      "android",
+      "korean",
+      "macos",
+      "remote-desktop",
+      "tailscale"
+    ]
+  },
+  "approvals": {
+    "images": true,
+    "publish": false,
+    "release": false
+  },
+  "local": {
+    "artifacts": "pending",
+    "version": "pending"
+  },
+  "remote": {
+    "push": "pending",
+    "metadata": "pending",
+    "tag": "not_requested",
+    "release": "not_requested",
+    "verification": "pending"
+  },
+  "result": "incomplete"
+}
