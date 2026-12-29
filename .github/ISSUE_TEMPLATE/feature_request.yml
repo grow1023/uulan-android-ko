@@ -1,0 +1,10 @@
+name: Translation or documentation suggestion
+description: Suggest clearer wording for a control or setup step.
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Current wording and proposed improvement
+      description: Omit personal details, credentials, addresses, device codes and logs.
+    validations:
+      required: true

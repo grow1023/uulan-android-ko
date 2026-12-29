@@ -1,0 +1,18 @@
+name: Connection or installation problem
+description: Report a problem with the Korean Android client or setup guide.
+body:
+  - type: markdown
+    attributes:
+      value: Do not share passwords, addresses, device codes, screenshots or raw logs.
+  - type: input
+    id: version
+    attributes:
+      label: Android and uulan versions
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Which step failed and what did you expect?
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 한국어 설치 및 연결 안내
+    url: https://github.com/grow1023/uulan-android-ko/blob/main/SETUP.md
+    about: 실제 기기에서 권한과 연결 순서를 확인합니다.

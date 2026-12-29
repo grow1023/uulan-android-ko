@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "locales": [
+    "en",
+    "ko",
+    "ja",
+    "zh"
+  ],
+  "visualLocales": [
+    "en",
+    "ko",
+    "ja",
+    "zh"
+  ],
+  "project": {
+    "name": "uulan Android KO",
+    "version": "0.2.1",
+    "license": "MIT",
+    "summary": {
+      "en": "Control your Mac from an Android phone or tablet with this unofficial Korean client.",
+      "ko": "안드로이드 폰과 태블릿에서 맥을 조작하는 비공식 한국어판입니다.",
+      "ja": "Android スマホやタブレットから Mac を操作する非公式の韓国語版です。",
+      "zh": "在 Android 手机或平板上操作 Mac 的非官方韩语版。"
+    }
+  },
+  "evidence": [
+    {
+      "id": "download",
+      "path": "SETUP.md",
+      "lines": [
+        7,
+        13
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "network",
+      "path": "SETUP.md",
+      "lines": [
+        15,
+        26
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "first-use",
+      "path": "SETUP.md",
+      "lines": [
+        28,
+        34
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "assistant",
+      "path": "AI_SETUP.md",
+      "lines": [
+        1,
+        23
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "results",
+      "path": "VERIFICATION.md",
+      "lines": [
+        33,
+        38
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "release",
+      "path": "VERIFICATION.md",
+      "lines": [
+        5,
+        31
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "source",
+      "path": "SOURCE.md",
+      "lines": [
+        1,
+        24
+      ],
+      "status": "documented"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "install",
+      "title": {
+        "en": "Korean controls",
+        "ko": "한국어 메뉴",
+        "ja": "韓国語のメニュー",
+        "zh": "韩语菜单"
+      },
+      "body": {
+        "en": "Find the APK in Releases. Check the file before installing.",
+        "ko": "릴리스에서 APK를 받고 설치 전에 파일을 확인합니다.",
+        "ja": "リリースから APK を入手し、インストール前に照合します。",
+        "zh": "从发布页下载 APK，安装前核对文件。"
+      },
+      "evidence": [
+        "download"
+      ]
+    },
+    {
+      "id": "network-path",
+      "title": {
+        "en": "Your Mac address",
+        "ko": "맥의 주소",
+        "ja": "Mac の接続先",
+        "zh": "Mac 的地址"
+      },
+      "body": {
+        "en": "Use the Tailscale address of the Mac, even away from home.",
+        "ko": "외부에서도 맥의 Tailscale 주소를 입력합니다.",
+        "ja": "外出先でも Mac の Tailscale アドレスを使います。",
+        "zh": "在外也能使用 Mac 的 Tailscale 地址。"
+      },
+      "evidence": [
+        "network"
+      ]
+    },
+    {
+      "id": "profile",
+      "title": {
+        "en": "60 fps preset",
+        "ko": "외부 작업 60fps",
+        "ja": "60 fps 設定",
+        "zh": "60 fps 预设"
+      },
+      "body": {
+        "en": "Keep your resolution setting and let the app select the codec.",
+        "ko": "해상도 설정을 유지하고 코덱은 앱이 선택합니다.",
+        "ja": "解像度の設定を保ち、コーデックを自動で選びます。",
+        "zh": "保留分辨率设置并自动选择编码方式。"
+      },
+      "evidence": [
+        "first-use"
+      ]
+    }
+  ],
+  "quickstart": {
+    "prerequisites": {
+      "en": "Optional file check on a Mac. Run this in the folder containing the APK and SHA256SUMS.",
+      "ko": "맥에서 파일을 확인하려면 APK와 SHA256SUMS를 같은 폴더에 두고 그곳에서 실행합니다.",
+      "ja": "Mac で確認する場合は APK と SHA256SUMS があるフォルダで実行します。",
+      "zh": "如需在 Mac 上验证，请在 APK 和 SHA256SUMS 所在的文件夹中运行。"
+    },
+    "commands": [
+      "shasum -a 256 -c SHA256SUMS"
+    ],
+    "expected": {
+      "en": "Expect OK after the filename. Stop if the check fails.",
+      "ko": "파일 이름 뒤에 OK가 표시됩니다. 실패하면 설치를 중단합니다.",
+      "ja": "ファイル名の後に OK と表示されます。失敗したらインストールを中止します。",
+      "zh": "文件名后应显示 OK。验证失败时请停止安装。"
+    },
+    "evidence": [
+      "release"
+    ]
+  },
+  "howItWorks": {
+    "layout": "flow",
+    "intro": {
+      "en": "Start beside the Mac. Test both video and typing before leaving.",
+      "ko": "맥 옆에서 먼저 연결합니다. 화면 표시와 글자 입력을 따로 확인합니다.",
+      "ja": "Mac のそばで画面と文字入力を別々に確認します。",
+      "zh": "先在 Mac 旁边分别测试画面和输入。"
+    },
+    "steps": [
+      {
+        "id": "android",
+        "title": {
+          "en": "Android",
+          "ko": "안드로이드",
+          "ja": "Android",
+          "zh": "Android"
+        },
+        "body": {
+          "en": "Install the Korean APK on 64-bit Android 8 or later.",
+          "ko": "64비트 Android 8 이상에서 한국어판 APK를 설치합니다.",
+          "ja": "64 ビットの Android 8 以降に韓国語版 APK を入れます。",
+          "zh": "在 64 位 Android 8 或更高版本上安装韩语版 APK。"
+        },
+        "evidence": [
+          "download"
+        ]
+      },
+      {
+        "id": "mac",
+        "title": {
+          "en": "Mac",
+          "ko": "맥",
+          "ja": "Mac",
+          "zh": "Mac"
+        },
+        "body": {
+          "en": "Check who can connect. Allow screen recording and accessibility.",
+          "ko": "접속 범위를 확인하고 화면 기록과 손쉬운 사용을 승인합니다.",
+          "ja": "接続範囲を確認し、画面収録とアクセシビリティを許可します。",
+          "zh": "确认允许连接的范围，再授权录屏和辅助功能。"
+        },
+        "evidence": [
+          "network"
+        ]
+      },
+      {
+        "id": "connect",
+        "title": {
+          "en": "Remote control",
+          "ko": "원격 제어",
+          "ja": "リモート操作",
+          "zh": "远程控制"
+        },
+        "body": {
+          "en": "Enter the Mac address and uulan password on Android.",
+          "ko": "맥의 Tailscale 주소와 uulan 암호를 앱에서 입력합니다.",
+          "ja": "Mac の Tailscale アドレスと uulan のパスワードを入力します。",
+          "zh": "在应用内输入 Mac 的 Tailscale 地址和 uulan 密码。"
+        },
+        "evidence": [
+          "first-use"
+        ]
+      }
+    ]
+  },
+  "useCases": [
+    {
+      "id": "remote-check",
+      "title": {
+        "en": "Before you leave",
+        "ko": "외출 전 확인",
+        "ja": "外出する前に",
+        "zh": "出门前测试"
+      },
+      "body": {
+        "en": "Type in a blank document. Disconnect and try again from a different network.",
+        "ko": "빈 문서에 한 글자를 입력합니다. 연결을 끊고 다른 네트워크에서 다시 접속합니다.",
+        "ja": "空の書類に文字を入力します。切断後、別の回線から再接続します。",
+        "zh": "在空白文档中输入一个字，断开后换个网络重新连接。"
+      },
+      "evidence": [
+        "first-use"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "access-limits",
+      "body": {
+        "en": "A stock Mac host may also accept LAN connections. Installing this APK does not restrict access to one device.",
+        "ko": "원본 맥 앱에는 같은 와이파이의 다른 기기도 접속을 시도할 수 있습니다. 접속 제한은 맥에서 설정합니다.",
+        "ja": "標準の Mac 版には同じ LAN の他の端末からも接続を試せます。接続制限は Mac 側で確認します。",
+        "zh": "同一局域网的其他设备也能尝试连接原版 Mac 客户端。请在 Mac 上确认访问范围。"
+      },
+      "evidence": [
+        "network"
+      ]
+    },
+    {
+      "id": "device-limits",
+      "body": {
+        "en": "One emulator input freeze was observed. Physical devices and off-site latency remain untested.",
+        "ko": "에뮬레이터에서 입력 중 한 번 멈췄습니다. 실제 단말의 동작과 외부망 지연은 확인하지 못했습니다.",
+        "ja": "エミュレーターで入力中に一度フリーズしました。実機と外部回線での遅延は未確認です。",
+        "zh": "模拟器输入时出现过一次无响应。尚未验证真机表现和外网延迟。"
+      },
+      "evidence": [
+        "results"
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "id": "checks",
+      "body": {
+        "en": "47 Android unit tests passed. The APK signature and package alignment were checked.",
+        "ko": "안드로이드 단위 테스트 47개가 통과했습니다. APK 서명과 파일 정렬을 확인했습니다.",
+        "ja": "Android の単体テスト 47 件が成功しました。APK 署名とアライメントも確認しました。",
+        "zh": "47 项 Android 单元测试通过，已核对 APK 签名和对齐方式。"
+      },
+      "evidence": [
+        "results"
+      ],
+      "status": "execution-verified"
+    }
+  ],
+  "next": {
+    "en": "Use the AI guide for setup. Enter the password only on your device.",
+    "ko": "AI에 설정을 맡겨도 암호는 기기에서 직접 입력합니다.",
+    "ja": "AI に設定を依頼する場合も、パスワードは端末で直接入力します。",
+    "zh": "即使让 AI 协助设置，也请在设备上自行输入密码。"
+  }
+}

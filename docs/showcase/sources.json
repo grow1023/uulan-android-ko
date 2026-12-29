@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "evidence": [
+    {
+      "id": "download",
+      "path": "SETUP.md",
+      "lines": [
+        7,
+        13
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "network",
+      "path": "SETUP.md",
+      "lines": [
+        15,
+        26
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "first-use",
+      "path": "SETUP.md",
+      "lines": [
+        28,
+        34
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "assistant",
+      "path": "AI_SETUP.md",
+      "lines": [
+        1,
+        23
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "results",
+      "path": "VERIFICATION.md",
+      "lines": [
+        33,
+        38
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "release",
+      "path": "VERIFICATION.md",
+      "lines": [
+        5,
+        31
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "source",
+      "path": "SOURCE.md",
+      "lines": [
+        1,
+        24
+      ],
+      "status": "documented"
+    }
+  ],
+  "claims": {
+    "install": [
+      "download"
+    ],
+    "network-path": [
+      "network"
+    ],
+    "profile": [
+      "first-use"
+    ],
+    "android": [
+      "download"
+    ],
+    "mac": [
+      "network"
+    ],
+    "connect": [
+      "first-use"
+    ],
+    "remote-check": [
+      "first-use"
+    ],
+    "access-limits": [
+      "network"
+    ],
+    "device-limits": [
+      "results"
+    ],
+    "checks": [
+      "results"
+    ],
+    "quickstart": [
+      "release"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+1	README.md
+3	README.*.md
+1	SETUP.md
+1	AI_SETUP.md
+1	VERIFICATION.md
+1	SOURCE.md
+1	patches/*.patch
+6	assets/*.png
+6	assets/ko/*.png
+6	assets/ja/*.png
+6	assets/zh/*.png
+1	SHA256SUMS
