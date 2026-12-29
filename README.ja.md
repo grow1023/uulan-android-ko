@@ -6,6 +6,8 @@
 
 [QR コード](assets/download-qr.png) · [検証記録](VERIFICATION.md) · [SHA256SUMS](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/SHA256SUMS) · [ソースとビルド](SOURCE.md)
 
+**接続前の注意** · [Mac 版 v1.1.1](https://github.com/jizizr/uulan/blob/2bf8c51ed6aa507869c8d8aebbfbebdcc1753780/README.md#L85) はパスワード、画面、入力をアプリ内で暗号化しません。Mac は信頼できるネットワークで使用し、[Tailscale の暗号化通信](https://tailscale.com/security)を利用します。近くの端末を選ばず、Mac の Tailscale IPv4 アドレスを直接入力します。切断時は接続を中止します。
+
 Android スマホやタブレットから Mac を操作する非公式の韓国語版です。
 
 ## 接続手順

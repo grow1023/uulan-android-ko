@@ -6,6 +6,8 @@
 
 [폰으로 QR 스캔](assets/download-qr.png) · [파일 확인](VERIFICATION.md) · [SHA256SUMS](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/SHA256SUMS) · [소스와 빌드](SOURCE.md)
 
+**연결 전 주의** · [원본 맥 앱 v1.1.1](https://github.com/jizizr/uulan/blob/2bf8c51ed6aa507869c8d8aebbfbebdcc1753780/README.md#L85)은 암호, 화면, 입력 내용을 앱에서 암호화하지 않습니다. 신뢰하는 네트워크에 맥을 두고 [Tailscale의 암호화 연결](https://tailscale.com/security)을 사용합니다. 주변 기기 목록 대신 **맥의 Tailscale IPv4 주소를 직접 입력**합니다. Tailscale 연결이 끊기면 접속을 중단합니다.
+
 안드로이드 폰과 태블릿에서 맥을 조작하는 비공식 한국어판입니다.
 
 ## 맥과 연결하는 순서

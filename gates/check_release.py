@@ -33,7 +33,7 @@ def check_apk(path):
 
 def check_guide(name, text):
     for item in (URL, "AI_SETUP.md", "SETUP.md", "VERIFICATION.md", "SOURCE.md",
-                 "SHA256SUMS", "assets/download-qr.png", "Tailscale", "원격 제어", "60fps"):
+                 "SHA256SUMS", "assets/download-qr.png", "Tailscale", "원격 제어", "60fps", "v1.1.1", "Tailscale IPv4", "https://tailscale.com/security"):
         require(item in text, f"Missing release information in {name} ({item})")
     require(URL in text[:500], f"APK link must appear first in {name}")
     for peer in GUIDES:
@@ -64,7 +64,7 @@ def check(root):
     require(DIGEST in read("VERIFICATION.md"), "Verification and checksum disagree")
     check_setup(read("SETUP.md"))
     ai = read("AI_SETUP.md")
-    for phrase in (REPO + "/blob/v0.2.1/SETUP.md", "서명", "허용", "기기에서", "하지 마세요", "암호", "확인"):
+    for phrase in ("Tailscale IPv4", "일반 LAN", "v1.1.1", REPO + "/blob/main/SETUP.md", "서명", "허용", "기기에서", "하지 마세요", "암호", "확인"):
         require(phrase in ai, f"Missing setup instruction ({phrase})")
     for name in GUIDES:
         check_guide(name, read(name))

@@ -6,6 +6,8 @@
 
 [手机扫码](assets/download-qr.png) · [验证记录](VERIFICATION.md) · [SHA256SUMS](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/SHA256SUMS) · [源码与构建](SOURCE.md)
 
+**连接前请注意** · [Mac 版 v1.1.1](https://github.com/jizizr/uulan/blob/2bf8c51ed6aa507869c8d8aebbfbebdcc1753780/README.md#L85) 不会在应用内加密密码、画面和输入。请把 Mac 放在可信的网络中，并使用 [Tailscale 加密连接](https://tailscale.com/security)。请手动输入 Mac 的 Tailscale IPv4 地址，不要选择附近的局域网设备。Tailscale 断开后请停止连接。
+
 在 Android 手机或平板上操作 Mac 的非官方韩语版。
 
 ## 连接步骤

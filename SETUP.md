@@ -2,6 +2,8 @@
 
 **[비공식 한국어 APK 0.2.1 받기](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/uulan-android-ko-0.2.1.apk)** · [AI에 설치 맡기기](AI_SETUP.md) · [파일 검증](VERIFICATION.md)
 
+**연결 전 주의** · [원본 맥 앱 v1.1.1](https://github.com/jizizr/uulan/blob/2bf8c51ed6aa507869c8d8aebbfbebdcc1753780/README.md#L85)은 암호, 화면, 입력 내용을 앱에서 암호화하지 않습니다. 신뢰하는 네트워크에 맥을 두고 [Tailscale의 암호화 연결](https://tailscale.com/security)을 사용합니다. 주변 기기 목록 대신 **맥의 Tailscale IPv4 주소를 직접 입력**합니다. Tailscale 연결이 끊기면 접속을 중단합니다.
+
 처음에는 맥 옆에서 설정합니다. 맥에는 화면을 보내는 uulan을, 안드로이드에는 이 저장소의 한국어판을 설치합니다. 외부에서는 두 기기에 설치한 Tailscale을 통해 맥 주소로 연결합니다. 처음 설정할 때 맥에서 직접 승인해야 하는 권한이 있습니다.
 
 ## 1. 안드로이드에 한국어판 설치
