@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "docs",
   "mode": "update",
-  "baselineCommit": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
-  "reviewedHead": "365f6bf60e6b4cac02b794531a9b398c142560d6",
+  "baselineCommit": "365f6bf60e6b4cac02b794531a9b398c142560d6",
+  "reviewedHead": "fe22149eb90ed4a73dc14e9c62f81900c967030e",
   "references": [
     {
       "repo": "jizizr/uulan",
@@ -75,20 +75,15 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
+    "since": "365f6bf60e6b4cac02b794531a9b398c142560d6",
     "files": [
-      ".github/SECURITY.md",
-      "AI_SETUP.md",
       "README.ja.md",
       "README.ko.md",
       "README.md",
       "README.zh.md",
-      "SETUP.md",
-      "docs/showcase/content.json",
-      "docs/showcase/sources.json",
       "gates/check_release.py"
     ],
-    "summary": "Checked the unencrypted connection warning in the pinned upstream Mac release. Updated four README files, the two guides, security policy, evidence references and the validation script. No patch or APK changes."
+    "summary": "Reviewed four translated guides in narrow layouts and tested the direct APK line in the offline checker. The signed release is unchanged."
   },
   "readiness": {
     "verified": [
@@ -98,7 +93,8 @@
       "47 Android unit tests",
       "Distribution checks and negative tests",
       "Anonymous Android download and SHA256 verification",
-      "Clean public tag checkout and application of Android patch to 38 source files"
+      "Clean public tag checkout and application of Android patch to 38 source files",
+      "First-screen links in 320 and 390 px offline layouts"
     ],
     "unverified": [
       "Physical device and external network connection",
