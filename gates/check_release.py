@@ -36,6 +36,9 @@ def check_guide(name, text):
                  "SHA256SUMS", "assets/download-qr.png", "Tailscale", "원격 제어", "60fps", "v1.1.1", "Tailscale IPv4", "https://tailscale.com/security"):
         require(item in text, f"Missing release information in {name} ({item})")
     require(URL in text[:500], f"APK link must appear first in {name}")
+    line = next(line for line in text.splitlines() if URL in line)
+    require(line.strip().endswith("](" + URL + ")**") and line.count("](") == 1,
+            f"Keep the APK on a separate line in {name}")
     for peer in GUIDES:
         if name != peer:
             require(f"]({peer})" in text, f"Missing locale link in {name}")

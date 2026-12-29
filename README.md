@@ -2,13 +2,15 @@
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh.md)
 
-**[한국어 APK 받기 · Download APK 0.2.1](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/uulan-android-ko-0.2.1.apk)** · [한국어 연결 안내](SETUP.md) · [AI에 맡기기](AI_SETUP.md)
+**[한국어 APK 받기 · Download 0.2.1](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/uulan-android-ko-0.2.1.apk)**
 
-[Check the file](VERIFICATION.md) · [SHA256SUMS](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/SHA256SUMS) · [Scan from a phone](assets/download-qr.png) · [Source and build](SOURCE.md)
+[맥 연결 안내](SETUP.md) · [AI setup](AI_SETUP.md) · [QR](assets/download-qr.png)
+
+[Verify](VERIFICATION.md) · [SHA256SUMS](https://github.com/grow1023/uulan-android-ko/releases/download/v0.2.1/SHA256SUMS) · [Source](SOURCE.md)
 
 **Check the connection first.** [Mac v1.1.1](https://github.com/jizizr/uulan/blob/2bf8c51ed6aa507869c8d8aebbfbebdcc1753780/README.md#L85) sends passwords, screen content and input without app-level encryption. Use the [encrypted Tailscale connection](https://tailscale.com/security) on a trusted host network. Enter the Mac’s Tailscale IPv4 address manually. Do not select a nearby LAN entry. Stop if Tailscale is offline.
 
-Control your Mac from an Android phone or tablet with this unofficial Korean client.
+[Mac setup](#connect-from-your-phone) · Unofficial Korean client for Android.
 
 ## Connect from your phone
 
