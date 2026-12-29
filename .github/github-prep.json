@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repoType": "docs",
-  "mode": "baseline",
-  "baselineCommit": null,
-  "reviewedHead": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
+  "mode": "update",
+  "baselineCommit": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
+  "reviewedHead": "365f6bf60e6b4cac02b794531a9b398c142560d6",
   "references": [
     {
       "repo": "jizizr/uulan",
@@ -24,6 +24,18 @@
       ],
       "rejected": [
         "The guide avoids port forwarding and browser access because the intended connection uses a private network."
+      ]
+    },
+    {
+      "repo": "jizizr/uulan",
+      "commit": "2bf8c51ed6aa507869c8d8aebbfbebdcc1753780",
+      "inspected": [
+        "README.md",
+        "docs/guide.md",
+        "crates/core/src/proto.rs"
+      ],
+      "adopted": [
+        "Mac v1.1.1 warns of unencrypted app traffic. Use a trusted network and enter the Tailscale address directly."
       ]
     }
   ],
@@ -62,14 +74,31 @@
   "privacy": {
     "gaps": []
   },
-  "diffReview": null,
+  "diffReview": {
+    "since": "a880514ff837131d9e9d7e3a6ae12ee0109faef6",
+    "files": [
+      ".github/SECURITY.md",
+      "AI_SETUP.md",
+      "README.ja.md",
+      "README.ko.md",
+      "README.md",
+      "README.zh.md",
+      "SETUP.md",
+      "docs/showcase/content.json",
+      "docs/showcase/sources.json",
+      "gates/check_release.py"
+    ],
+    "summary": "Checked the unencrypted connection warning in the pinned upstream Mac release. Updated four README files, the two guides, security policy, evidence references and the validation script. No patch or APK changes."
+  },
   "readiness": {
     "verified": [
       "Release digest and QR destination",
       "Signature and 16 KB package alignment",
       "Patch applied to the pinned source and compared across 38 files",
       "47 Android unit tests",
-      "Distribution checks and negative tests"
+      "Distribution checks and negative tests",
+      "Anonymous Android download and SHA256 verification",
+      "Clean public tag checkout and application of Android patch to 38 source files"
     ],
     "unverified": [
       "Physical device and external network connection",

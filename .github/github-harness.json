@@ -23,19 +23,19 @@
   },
   "approvals": {
     "images": true,
-    "publish": false,
-    "release": false
+    "publish": true,
+    "release": true
   },
   "local": {
     "artifacts": "complete",
-    "version": "pending"
+    "version": "0.2.1"
   },
   "remote": {
-    "push": "pending",
-    "metadata": "pending",
-    "tag": "not_requested",
-    "release": "not_requested",
-    "verification": "pending"
+    "push": "complete",
+    "metadata": "complete",
+    "tag": "complete",
+    "release": "complete",
+    "verification": "complete"
   },
-  "result": "incomplete"
+  "result": "complete"
 }
